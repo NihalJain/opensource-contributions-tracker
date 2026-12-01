@@ -1,6 +1,6 @@
 # OpenSource Contributions Report
 
-*Report auto-generated on: 2026-11-30 07:01:02 for period 1970-01-01 to 2026-12-01*
+*Report auto-generated on: 2026-12-01 15:00:23 for period 1970-01-01 to 2026-12-02*
 
 ## Overall Summary
 
@@ -57,7 +57,7 @@
 | Apache Phoenix | <img src='https://avatars.githubusercontent.com/u/47359?v=4' width='12' height='12'> [apache/phoenix-thirdparty](https://github.com/apache/phoenix-thirdparty) | <img src='https://avatars.githubusercontent.com/u/3429351?v=4' width='12' height='12'> [Nihal Jain](https://github.com/NihalJain) | 4 | 1 | 0 | 1 | 0 | 0 | 1 | 2 |
 | Apache Pinot | <img src='https://avatars.githubusercontent.com/u/62676312?v=4' width='12' height='12'> [pinot-contrib/pinot-docs](https://github.com/pinot-contrib/pinot-docs) | <img src='https://avatars.githubusercontent.com/u/3429351?v=4' width='12' height='12'> [Nihal Jain](https://github.com/NihalJain) | 71 | 2 | 0 | 2 | 0 | 0 | 2 | 4 |
 | Apache Pinot | <img src='https://avatars.githubusercontent.com/u/47359?v=4' width='12' height='12'> [apache/pinot](https://github.com/apache/pinot) | <img src='https://avatars.githubusercontent.com/u/3429351?v=4' width='12' height='12'> [Nihal Jain](https://github.com/NihalJain) | 146 | 5 | 2 | 6 | 2 | 7 | 4 | 20 |
-| Apache Zookeeper | <img src='https://avatars.githubusercontent.com/u/47359?v=4' width='12' height='12'> [apache/zookeeper](https://github.com/apache/zookeeper) | <img src='https://avatars.githubusercontent.com/u/3429351?v=4' width='12' height='12'> [Nihal Jain](https://github.com/NihalJain) | 84 | 2 | 0 | 2 | 0 | 0 | 0 | 2 |
+| Apache Zookeeper | <img src='https://avatars.githubusercontent.com/u/47359?v=4' width='12' height='12'> [apache/zookeeper](https://github.com/apache/zookeeper) | <img src='https://avatars.githubusercontent.com/u/3429351?v=4' width='12' height='12'> [Nihal Jain](https://github.com/NihalJain) | 83 | 2 | 0 | 2 | 0 | 0 | 0 | 2 |
 | Codeburn | <img src='https://avatars.githubusercontent.com/u/277308000?v=4' width='12' height='12'> [getagentseal/codeburn](https://github.com/getagentseal/codeburn) | <img src='https://avatars.githubusercontent.com/u/3429351?v=4' width='12' height='12'> [Nihal Jain](https://github.com/NihalJain) | 11 | 8 | 0 | 6 | 0 | 3 | 0 | 11 |
 
 ## Activity Details
@@ -292,7 +292,7 @@
 | [#142](https://github.com/apache/hbase-thirdparty/pull/142) | HBASE-29225 [hbase-thirdparty] Add module for Jetty 12 with EE8 and add support for toolchain based JDK selection | ✅ Merged | 2025-07-10 | 2025-08-02 |  |
 | [#143](https://github.com/apache/hbase-thirdparty/pull/143) | [DO NOT MERGE] PR just to test build | ❌ Closed | 2025-07-25 | 2025-07-31 |  |
 | [#144](https://github.com/apache/hbase-thirdparty/pull/144) | HBASE-29465 [hbase-thirdparty] Update yetus to a newer version | ✅ Merged | 2025-07-25 | 2025-07-28 |  |
-| [#145](https://github.com/apache/hbase-thirdparty/pull/145) | HBASE-29475 [hbase-thirdparty] Add spotless in pre commit check | 🔄 Open | 2025-07-28 | 2026-11-26 |  |
+| [#145](https://github.com/apache/hbase-thirdparty/pull/145) | HBASE-29475 [hbase-thirdparty] Add spotless in pre commit check | 🔄 Open | 2025-07-28 | 2026-12-01 |  |
 | [#146](https://github.com/apache/hbase-thirdparty/pull/146) | HBASE-29488 [hbase-thirdparty] Bump dependency versions before releasing | ✅ Merged | 2025-08-02 | 2025-08-04 |  |
 | [#147](https://github.com/apache/hbase-thirdparty/pull/147) | HBASE-29489 [hbase-thirdparty] Bump protobuf java to 4.31.1 | ✅ Merged | 2025-08-02 | 2025-08-04 |  |
 
